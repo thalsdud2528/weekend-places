@@ -115,3 +115,11 @@ async function loadPlaces() {
 }
 
 loadPlaces();
+
+const gameFrame = document.querySelector("#sunrise-game");
+window.addEventListener("message", (event) => {
+  if (event.origin !== window.location.origin || event.source !== gameFrame.contentWindow) return;
+
+  const height = event.data?.gameHeight;
+  if (Number.isFinite(height) && height > 0) gameFrame.style.height = `${Math.ceil(height)}px`;
+});

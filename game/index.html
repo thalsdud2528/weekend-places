@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#27253d">
+<title>첫 해를 깨워라!</title>
+<script>
+  if (window.self !== window.top) document.documentElement.classList.add("is-embedded");
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    background: #fbf1e6;
+    color: #302640;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; }
+  button, input { font: inherit; }
+
+  main {
+    width: min(660px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: clamp(18px, 5vw, 50px) 0;
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: 8px;
+    color: #7c362b;
+    font-weight: 700;
+    text-underline-offset: 3px;
+  }
+
+  .is-embedded { background: transparent; }
+  .is-embedded main { width: 100%; padding: 0; }
+  .is-embedded .back-link { display: none; }
+  .is-embedded .game { box-shadow: none; }
+
+  .game {
+    overflow: hidden;
+    border: 1px solid #e8d6c9;
+    border-radius: 26px;
+    background: #fffaf5;
+    box-shadow: 0 18px 65px #5e334219;
+  }
+
+  header {
+    padding: 24px clamp(20px, 5vw, 36px) 20px;
+    background: #27253d;
+    color: #fff6e8;
+  }
+
+  h1 { margin: 0; font-size: clamp(2rem, 7vw, 3.2rem); letter-spacing: -.055em; }
+  header p { margin: 8px 0 0; color: #ecdded; line-height: 1.6; word-break: keep-all; }
+
+  .scene {
+    --light: 0;
+    --sun-top: 85%;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    height: clamp(168px, 45vw, 285px);
+    background:
+      radial-gradient(circle at 15% 20%, #faf3ef 0 1px, transparent 2px),
+      radial-gradient(circle at 78% 14%, #faf3ef 0 1px, transparent 2px),
+      radial-gradient(circle at 84% 33%, #faf3ef 0 1px, transparent 2px),
+      linear-gradient(#27253d, #544260 61%, #976784);
+  }
+
+  .scene::before {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(#50456c, #c26f77 39%, #ffbe88 66%, #ffd69b);
+    opacity: var(--light);
+    transition: opacity 420ms ease;
+    content: "";
+  }
+
+  .sun {
+    position: absolute;
+    top: var(--sun-top);
+    left: 50%;
+    width: clamp(61px, 15vw, 105px);
+    aspect-ratio: 1;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: radial-gradient(circle at 42% 36%, #fff9cd, #ffc576 67%, #f08960);
+    box-shadow: 0 0 48px 12px #ffac5170;
+    transition: top 420ms ease;
+  }
+
+  .headlands, .water, .reflection { position: absolute; inset: 0; pointer-events: none; }
+  .headlands {
+    background: linear-gradient(#676188, #454968);
+    clip-path: polygon(0 51%, 11% 48%, 22% 56%, 31% 59%, 36% 69%, 64% 69%, 73% 60%, 82% 55%, 94% 56%, 100% 51%, 100% 71%, 0 71%);
+  }
+  .water {
+    top: 69%;
+    background:
+      repeating-linear-gradient(0deg, #f0cbca1c 0 1px, #0000 1px 9px),
+      linear-gradient(#666183, #393957);
+  }
+
+  .reflection {
+    top: 69%;
+    opacity: var(--light);
+    background: radial-gradient(ellipse 21% 130% at 50% -3%, #ffdb9eb0, transparent);
+    transition: opacity 420ms ease;
+  }
+
+  .controls { padding: 22px clamp(20px, 5vw, 36px) 28px; }
+  .meter-label { display: flex; justify-content: space-between; font-weight: 750; }
+  #charge-value { color: #9b4030; font-variant-numeric: tabular-nums; }
+
+  progress {
+    display: block;
+    inline-size: 100%;
+    block-size: 13px;
+    margin: 8px 0 16px;
+    overflow: hidden;
+    appearance: none;
+    border: 0;
+    border-radius: 20px;
+    background: #f2e5df;
+    color: #b85238;
+  }
+
+  progress::-webkit-progress-bar { background: #f2e5df; border-radius: 20px; }
+  progress::-webkit-progress-value { background: linear-gradient(90deg,#b85238,#e5934f); border-radius: 20px; }
+  progress::-moz-progress-bar { background: #b85238; border-radius: 20px; }
+
+  .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+  .buttons > button { flex: 1 1 9rem; }
+  button {
+    min-height: 46px;
+    padding: 9px 13px;
+    border: 1px solid #e6c4b4;
+    border-radius: 11px;
+    background: #faece4;
+    color: #7c362b;
+    font-weight: 750;
+    cursor: pointer;
+  }
+
+  button:hover:not(:disabled) { background: #f8ded0; }
+  #tap-button { background: #933c2d; border-color: #933c2d; color: white; }
+  #tap-button:hover:not(:disabled) { background: #762e24; }
+  button:disabled { opacity: .62; cursor: default; }
+  :focus-visible { outline: 3px solid #865146; outline-offset: 3px; }
+  .status { margin: 12px 0 0; color: #5a4b60; line-height: 1.55; font-size: .91rem; }
+
+  .result {
+    margin-top: 20px;
+    padding: 16px;
+    border: 1px solid #eed2b8;
+    border-radius: 15px;
+    background: #fff1de;
+  }
+  .result h2 { margin: 0 0 8px; font-size: 1.35rem; }
+  .result label { display: block; margin-bottom: 6px; font-size: .9rem; font-weight: 700; }
+  .result input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #e6c4b4;
+    border-radius: 8px;
+    background: #fffaf5;
+    color: #302640;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back-link" href="../">← 일출 명소로 돌아가기</a>
+  <article class="game" aria-labelledby="game-title">
+    <header>
+      <h1 id="game-title">첫 해를 깨워라!</h1>
+      <p>휴대폰을 흔들거나 버튼을 눌러 새해 첫 해를 띄우세요.</p>
+    </header>
+    <div class="scene" aria-hidden="true">
+      <span class="sun"></span>
+      <span class="headlands"></span>
+      <span class="water"></span>
+      <span class="reflection"></span>
+    </div>
+    <div class="controls">
+      <div class="meter-label">
+        <label for="charge">일출 게이지</label>
+        <span id="charge-value" aria-hidden="true">0%</span>
+      </div>
+      <progress id="charge" value="0" max="100"></progress>
+      <div class="buttons">
+        <button id="motion-button" type="button">흔들기 시작</button>
+        <button id="tap-button" type="button">빛 모으기 +10%</button>
+      </div>
+      <p id="game-status" class="status" role="status">게이지가 가득 차면 오늘의 커밋 메시지가 나와요.</p>
+
+      <section id="result" class="result" aria-labelledby="result-title" hidden>
+        <h2 id="result-title" tabindex="-1">새해 첫 해가 떴어요!</h2>
+        <label for="commit-message">오늘의 커밋 메시지</label>
+        <input id="commit-message" readonly>
+        <div class="buttons">
+          <button id="copy-button" type="button">메시지 복사</button>
+          <button id="reset-button" type="button">다시 하기</button>
+        </div>
+        <p id="copy-status" class="status" role="status"></p>
+      </section>
+    </div>
+  </article>
+</main>
+<script>
+  const scene = document.querySelector(".scene");
+  const charge = document.querySelector("#charge");
+  const chargeValue = document.querySelector("#charge-value");
+  const motionButton = document.querySelector("#motion-button");
+  const tapButton = document.querySelector("#tap-button");
+  const gameStatus = document.querySelector("#game-status");
+  const result = document.querySelector("#result");
+  const resultTitle = document.querySelector("#result-title");
+  const commitMessage = document.querySelector("#commit-message");
+  const copyStatus = document.querySelector("#copy-status");
+
+  if (window.self !== window.top && "ResizeObserver" in window) {
+    const gameSizeObserver = new ResizeObserver(([entry]) => {
+      window.parent.postMessage({ gameHeight: entry.contentRect.height }, window.location.origin);
+    });
+    gameSizeObserver.observe(document.querySelector("main"));
+  }
+
+  let energy = 0;
+  let shakes = 0;
+  let taps = 0;
+  let motionEnabled = false;
+  let previousSample = null;
+  let lastShake = -Infinity;
+  let sensorTimer;
+
+  function render() {
+    charge.value = energy;
+    chargeValue.textContent = energy + "%";
+    scene.style.setProperty("--light", energy / 100);
+    scene.style.setProperty("--sun-top", (85 - energy * 0.42) + "%");
+    tapButton.disabled = energy === 100;
+    motionButton.disabled = motionEnabled || energy === 100;
+  }
+
+  function addLight(source) {
+    if (energy === 100) return;
+    if (source === "shake") shakes += 1;
+    else taps += 1;
+    energy = Math.min(100, energy + 10);
+    render();
+
+    if (energy === 100) {
+      window.clearTimeout(sensorTimer);
+      commitMessage.value = "feat: 새해 첫 해를 띄우다 (흔들기 " + shakes + "회, 버튼 " + taps + "회)";
+      gameStatus.textContent = "";
+      result.hidden = false;
+      resultTitle.focus();
+      navigator.vibrate?.(65);
+    }
+  }
+
+  function recordMotion(event) {
+    if (energy === 100) return;
+    const sample = event.accelerationIncludingGravity;
+    if (!sample || ![sample.x, sample.y, sample.z].every(Number.isFinite)) return;
+    window.clearTimeout(sensorTimer);
+    const vector = [sample.x, sample.y, sample.z];
+    if (previousSample) {
+      const change = Math.hypot(
+        vector[0] - previousSample[0],
+        vector[1] - previousSample[1],
+        vector[2] - previousSample[2]
+      );
+      const time = performance.now();
+      if (change >= 10 && time - lastShake >= 240) {
+        lastShake = time;
+        gameStatus.textContent = "빛이 모이고 있어요. 계속 흔들거나 버튼을 눌러 보세요.";
+        addLight("shake");
+      }
+    }
+    previousSample = vector;
+  }
+
+  motionButton.addEventListener("click", async () => {
+    const motion = window.DeviceMotionEvent;
+    if (!motion || !window.isSecureContext) {
+      gameStatus.textContent = "이 환경에서는 센서를 사용할 수 없어요. 빛 모으기 버튼으로 계속해 주세요.";
+      return;
+    }
+
+    motionButton.disabled = true;
+    try {
+      if (typeof motion.requestPermission === "function" && await motion.requestPermission() !== "granted") {
+        gameStatus.textContent = "센서 권한이 허용되지 않았어요. 빛 모으기 버튼으로 계속해 주세요.";
+        return;
+      }
+      if (energy === 100) return;
+      motionEnabled = true;
+      window.addEventListener("devicemotion", recordMotion);
+      gameStatus.textContent = "휴대폰을 가볍게 흔들어 보세요.";
+      sensorTimer = window.setTimeout(() => {
+        gameStatus.textContent = "흔들기가 감지되지 않으면 빛 모으기 버튼을 눌러 보세요.";
+      }, 2600);
+    } catch {
+      gameStatus.textContent = "센서를 시작하지 못했어요. 빛 모으기 버튼으로 계속해 주세요.";
+    } finally {
+      render();
+    }
+  });
+
+  tapButton.addEventListener("click", () => addLight("tap"));
+
+  document.querySelector("#copy-button").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(commitMessage.value);
+      copyStatus.textContent = "커밋 메시지를 복사했어요.";
+    } catch {
+      commitMessage.focus();
+      commitMessage.select();
+      copyStatus.textContent = "선택된 메시지를 직접 복사해 주세요.";
+    }
+  });
+
+  document.querySelector("#reset-button").addEventListener("click", () => {
+    energy = 0;
+    shakes = 0;
+    taps = 0;
+    lastShake = -Infinity;
+    previousSample = null;
+    result.hidden = true;
+    copyStatus.textContent = "";
+    gameStatus.textContent = motionEnabled
+      ? "휴대폰을 흔들거나 빛 모으기 버튼을 눌러 다시 시작하세요."
+      : "게이지가 가득 차면 오늘의 커밋 메시지가 나와요.";
+    render();
+    tapButton.focus();
+  });
+</script>
+</body>
+</html>
