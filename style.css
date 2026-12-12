@@ -4,6 +4,9 @@
   color: #142b50;
   background: #f1f5fc;
   --blue: #2356c4;
+  --blue-ink: #183e88;
+  --blue-tint: #edf3ff;
+  --blue-line: #9ab7eb;
   --muted: #4d6180;
   --line: #dce6f4;
 }
@@ -143,14 +146,14 @@ button {
   padding: 8px 16px;
   border: 1px solid transparent;
   border-radius: 11px;
-  background: #edf3ff;
-  color: #234987;
+  background: var(--blue-tint);
+  color: var(--blue-ink);
   font-weight: 700;
   cursor: pointer;
 }
 
 .region-button:hover {
-  border-color: #82a7ea;
+  border-color: var(--blue-line);
   background: #e0ebff;
 }
 
@@ -182,6 +185,94 @@ button {
   font-weight: 650;
 }
 
+.results-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(290px, 35%);
+  gap: 18px;
+  align-items: start;
+}
+
+.map-panel {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 4px 14px #162f5910;
+}
+
+.map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 60px;
+  padding: 10px 18px;
+}
+
+.map-heading h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.map-reset {
+  min-height: 38px;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--blue-tint);
+  color: var(--blue-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.map-reset:hover {
+  border-color: var(--blue-line);
+}
+
+.place-map {
+  z-index: 0;
+  height: clamp(320px, 44vw, 530px);
+  border-top: 1px solid var(--line);
+  background: var(--blue-tint);
+  font-family: inherit;
+}
+
+.place-map .leaflet-control-zoom a {
+  color: var(--blue-ink);
+}
+
+.place-map .leaflet-popup-content {
+  color: var(--blue-ink);
+  font-size: 0.95rem;
+}
+
+.map-marker {
+  display: grid;
+  place-items: center;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 2px 7px #152d5a60;
+  color: white;
+  font-size: 0.93rem;
+  font-weight: 800;
+}
+
+.map-marker.is-selected {
+  background: var(--blue-ink);
+  box-shadow: 0 0 0 4px #2356c455, 0 2px 7px #152d5a60;
+}
+
+.map-message {
+  margin: 0;
+  padding: 12px 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .place-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
@@ -195,46 +286,84 @@ button {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 24px;
+  padding: 18px 20px;
   border: 1px solid var(--line);
   border-radius: 20px;
   background: white;
   box-shadow: 0 4px 14px #162f5910;
 }
 
+.place-card.is-selected {
+  border-color: var(--blue-line);
+  background: #f9fbff;
+  box-shadow: 0 0 0 2px var(--blue-tint);
+}
+
+.card-labels, .card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.place-number {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
 .place-kind {
   padding: 5px 10px;
   border-radius: 6px;
-  background: #e9f1ff;
-  color: #19468d;
+  background: var(--blue-tint);
+  color: var(--blue-ink);
   font-size: 0.83rem;
   font-weight: 750;
 }
 
 .place-name {
-  margin: 14px 0 0;
+  margin: 11px 0 0;
   font-size: 1.25rem;
   letter-spacing: -0.035em;
   overflow-wrap: anywhere;
 }
 
 .place-description {
-  margin: 8px 0 20px;
+  margin: 6px 0 12px;
   color: var(--muted);
   line-height: 1.6;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 
-.place-source {
+.card-actions {
   margin-top: auto;
-  color: #204fae;
+  gap: 8px 16px;
+}
+
+.place-source, .place-location {
+  color: var(--blue-ink);
   font-size: 0.9rem;
   font-weight: 750;
   text-decoration: none;
 }
 
-.place-source:hover {
+.place-location {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: var(--blue-tint);
+}
+
+.place-source:hover, .place-location:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -250,6 +379,12 @@ button {
   line-height: 1.6;
 }
 
+@media (max-width: 850px) {
+  .results-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 600px) {
   .shell {
     width: calc(100% - 32px);
@@ -257,7 +392,7 @@ button {
   }
 
   .hero {
-    min-height: 212px;
+    min-height: 184px;
     padding: 30px 24px;
     border-radius: 20px;
   }
@@ -291,5 +426,9 @@ button {
     flex: 1 0 60px;
     min-width: 0;
     padding-inline: 10px;
+  }
+
+  .place-map {
+    height: 294px;
   }
 }

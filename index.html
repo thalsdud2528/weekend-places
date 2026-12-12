@@ -5,7 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1646ae">
   <title>주말 어디갈까</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
   <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+  <script src="./map.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -34,20 +39,38 @@
           <h2 id="results-title"></h2>
           <span id="place-count" class="place-count"></span>
         </header>
-        <ul id="place-list" class="place-list"></ul>
-        <p id="empty-state" class="message" hidden>아직 등록된 여행지가 없어요.</p>
+        <div class="results-layout">
+          <section id="map-panel" class="map-panel" aria-labelledby="map-title">
+            <header class="map-heading">
+              <h3 id="map-title">여행지 지도</h3>
+              <button id="map-reset" class="map-reset" type="button" hidden>전체 보기</button>
+            </header>
+            <div id="place-map" class="place-map" role="region" aria-labelledby="map-title"></div>
+            <p id="map-message" class="map-message" role="status" hidden></p>
+          </section>
+          <div>
+            <ul id="place-list" class="place-list"></ul>
+            <p id="empty-state" class="message" hidden>아직 등록된 여행지가 없어요.</p>
+          </div>
+        </div>
       </section>
     </section>
   </main>
 
   <template id="place-template">
     <li class="place-card">
-      <span class="place-kind"></span>
+      <div class="card-labels">
+        <span class="place-number" aria-hidden="true"></span>
+        <span class="place-kind"></span>
+      </div>
       <h3 class="place-name"></h3>
       <p class="place-description"></p>
-      <a class="place-source" target="_blank" rel="noopener noreferrer">
-        출처 보기 <span aria-hidden="true">↗</span>
-      </a>
+      <div class="card-actions">
+        <a class="place-location" target="_blank" rel="noopener noreferrer">지도에서 보기</a>
+        <a class="place-source" target="_blank" rel="noopener noreferrer">
+          출처 보기 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </li>
   </template>
 </body>
