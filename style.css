@@ -1,14 +1,19 @@
 :root {
   color-scheme: light;
   font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
-  color: #142b50;
-  background: #f1f5fc;
-  --blue: #2356c4;
-  --blue-ink: #183e88;
-  --blue-tint: #edf3ff;
-  --blue-line: #9ab7eb;
-  --muted: #4d6180;
-  --line: #dce6f4;
+  color: #1e3129;
+  background: #f6f7f0;
+  --green-dark: #1b503a;
+  --green-light: #eaf2e8;
+  --green-hover: #dcebdc;
+  --green-line: #9eb5a2;
+  --red: #a5233b;
+  --red-dark: #79172b;
+  --red-light: #f8e8eb;
+  --red-line: #cb8692;
+  --muted: #52675a;
+  --line: #dce6da;
+  --surface-shadow: 0 4px 14px #243b2d12;
 }
 
 *, *::before, *::after {
@@ -28,7 +33,7 @@ button {
 }
 
 :focus-visible {
-  outline: 3px solid #386ad0;
+  outline: 3px solid #367451;
   outline-offset: 4px;
 }
 
@@ -47,8 +52,8 @@ button {
   min-height: 272px;
   padding: 48px clamp(30px, 6vw, 72px);
   border-radius: 28px;
-  background: linear-gradient(115deg, #143675, #184bb2 55%, #2a65d8);
-  box-shadow: 0 16px 38px #1e54b32b;
+  background: linear-gradient(115deg, #0e3629, #144f3c 55%, #28694a);
+  box-shadow: 0 16px 38px #1744332b;
   color: white;
 }
 
@@ -62,7 +67,7 @@ button {
 
 .hero p {
   margin: 16px 0 0;
-  color: #e1ebff;
+  color: #e5f0e3;
   font-size: clamp(1rem, 2.3vw, 1.32rem);
   line-height: 1.6;
 }
@@ -74,9 +79,9 @@ button {
   width: 57%;
   transform: rotate(-16deg);
   background:
-    radial-gradient(ellipse at 60% 55%, #a8d2ff55, transparent 66%),
-    repeating-linear-gradient(0deg, #c8e2ff35 0 1px, transparent 1px 34px),
-    repeating-linear-gradient(90deg, #c8e2ff35 0 1px, transparent 1px 34px);
+    radial-gradient(ellipse at 60% 55%, #a4c6a755, transparent 66%),
+    repeating-linear-gradient(0deg, #e4eedb35 0 1px, transparent 1px 34px),
+    repeating-linear-gradient(90deg, #e4eedb35 0 1px, transparent 1px 34px);
   mask-image: linear-gradient(90deg, transparent, black 42%);
 }
 
@@ -84,7 +89,7 @@ button {
   position: absolute;
   inset: 41% 15% auto 31%;
   height: 33%;
-  border: 2px dashed #d9ecff9e;
+  border: 2px dashed #f4d5c6a6;
   border-left-color: transparent;
   border-bottom-color: transparent;
   border-radius: 40% 45% 0 0;
@@ -99,16 +104,17 @@ button {
   aspect-ratio: 1;
   place-items: center;
   transform: rotate(-29deg);
+  border: 2px solid #fff7ea;
   border-radius: 50% 50% 50% 12%;
-  background: #f0f6ff;
-  box-shadow: -8px 10px 24px #123a8466;
+  background: linear-gradient(145deg, #c44550, var(--red));
+  box-shadow: -8px 10px 24px #13352a66;
 }
 
 .map-pin::after {
   width: 23px;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #2e63d3;
+  background: #fff7ea;
   content: "";
 }
 
@@ -146,20 +152,20 @@ button {
   padding: 8px 16px;
   border: 1px solid transparent;
   border-radius: 11px;
-  background: var(--blue-tint);
-  color: var(--blue-ink);
+  background: var(--green-light);
+  color: var(--green-dark);
   font-weight: 700;
   cursor: pointer;
 }
 
 .region-button:hover {
-  border-color: var(--blue-line);
-  background: #e0ebff;
+  border-color: var(--green-line);
+  background: var(--green-hover);
 }
 
 .region-button[aria-pressed="true"] {
-  border-color: var(--blue);
-  background: var(--blue);
+  border-color: var(--red);
+  background: var(--red);
   color: white;
 }
 
@@ -198,7 +204,7 @@ button {
   border: 1px solid var(--line);
   border-radius: 20px;
   background: white;
-  box-shadow: 0 4px 14px #162f5910;
+  box-shadow: var(--surface-shadow);
 }
 
 .map-heading {
@@ -220,31 +226,32 @@ button {
   padding: 5px 12px;
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: var(--blue-tint);
-  color: var(--blue-ink);
+  background: var(--green-light);
+  color: var(--green-dark);
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
 }
 
 .map-reset:hover {
-  border-color: var(--blue-line);
+  border-color: var(--green-line);
 }
 
 .place-map {
   z-index: 0;
   height: clamp(320px, 44vw, 530px);
   border-top: 1px solid var(--line);
-  background: var(--blue-tint);
+  background: var(--green-light);
   font-family: inherit;
 }
 
-.place-map .leaflet-control-zoom a {
-  color: var(--blue-ink);
+.place-map .leaflet-control-zoom a,
+.place-map .leaflet-control-attribution a {
+  color: var(--green-dark);
 }
 
 .place-map .leaflet-popup-content {
-  color: var(--blue-ink);
+  color: var(--green-dark);
   font-size: 0.95rem;
 }
 
@@ -253,16 +260,16 @@ button {
   place-items: center;
   border: 2px solid white;
   border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 2px 7px #152d5a60;
+  background: var(--red);
+  box-shadow: 0 2px 7px #24392d60;
   color: white;
   font-size: 0.93rem;
   font-weight: 800;
 }
 
 .map-marker.is-selected {
-  background: var(--blue-ink);
-  box-shadow: 0 0 0 4px #2356c455, 0 2px 7px #152d5a60;
+  background: var(--red-dark);
+  box-shadow: 0 0 0 4px #a5233b55, 0 2px 7px #24392d60;
 }
 
 .map-message {
@@ -290,13 +297,13 @@ button {
   border: 1px solid var(--line);
   border-radius: 20px;
   background: white;
-  box-shadow: 0 4px 14px #162f5910;
+  box-shadow: var(--surface-shadow);
 }
 
 .place-card.is-selected {
-  border-color: var(--blue-line);
-  background: #f9fbff;
-  box-shadow: 0 0 0 2px var(--blue-tint);
+  border-color: var(--red-line);
+  background: #fff9f9;
+  box-shadow: 0 0 0 2px var(--red-light);
 }
 
 .card-labels, .card-actions {
@@ -312,7 +319,7 @@ button {
   height: 26px;
   place-items: center;
   border-radius: 50%;
-  background: var(--blue);
+  background: var(--red);
   color: white;
   font-size: 0.8rem;
   font-weight: 800;
@@ -321,8 +328,8 @@ button {
 .place-kind {
   padding: 5px 10px;
   border-radius: 6px;
-  background: var(--blue-tint);
-  color: var(--blue-ink);
+  background: var(--green-light);
+  color: var(--green-dark);
   font-size: 0.83rem;
   font-weight: 750;
 }
@@ -348,7 +355,7 @@ button {
 }
 
 .place-source, .place-location {
-  color: var(--blue-ink);
+  color: var(--green-dark);
   font-size: 0.9rem;
   font-weight: 750;
   text-decoration: none;
@@ -360,7 +367,7 @@ button {
   min-height: 36px;
   padding: 5px 10px;
   border-radius: 7px;
-  background: var(--blue-tint);
+  background: var(--green-light);
 }
 
 .place-source:hover, .place-location:hover {
@@ -371,9 +378,9 @@ button {
 .message {
   margin: 0;
   padding: 30px 20px;
-  border: 1px dashed #a8bad9;
+  border: 1px dashed var(--green-line);
   border-radius: 18px;
-  background: #f9fbff;
+  background: #fafcf7;
   color: var(--muted);
   text-align: center;
   line-height: 1.6;
