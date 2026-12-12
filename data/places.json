@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시"],
+  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시", "울산", "포항", "동해", "여수", "당진"],
   "places": [
     {
       "region": "서울",
@@ -100,6 +100,86 @@
       "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.80689, "lng": 129.51128 },
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4862"
+    },
+    {
+      "region": "울산",
+      "name": "간절곶",
+      "desc": "등대 앞 탁 트인 바다에서 맞는 첫 해",
+      "kind": "곶",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.35921, "lng": 129.36179 },
+      "source": "https://www.ulsan.go.kr/tour/kor/contents.ulsan?mId=001001004002000000"
+    },
+    {
+      "region": "울산",
+      "name": "대왕암공원",
+      "desc": "해안 바위 너머로 떠오르는 동해의 해",
+      "kind": "공원",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.49238, "lng": 129.43969 },
+      "source": "https://webzine.ulsan.go.kr/contents/view.do?bbsId=BBSMSTR_000000000180&nttId=15494"
+    },
+    {
+      "region": "포항",
+      "name": "호미곶 해맞이광장",
+      "desc": "상생의 손 너머 수평선에서 맞는 첫 해",
+      "kind": "광장",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 36.07679, "lng": 129.56803 },
+      "source": "https://pohang.go.kr/phtour/wmap/tourInformation/view.do?tour_info_idx=191"
+    },
+    {
+      "region": "포항",
+      "name": "구룡포해수욕장",
+      "desc": "바다를 향한 백사장에서 맞는 동해 일출",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.99721, "lng": 129.56669 },
+      "source": "https://www1.pohang.go.kr/dept/contents.do?mid=0305010100"
+    },
+    {
+      "region": "동해",
+      "name": "추암해변",
+      "desc": "촛대바위 곁으로 떠오르는 해를 보는 곳",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 37.4791, "lng": 129.1594 },
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a6bc2c12-ecf6-4cda-ab2d-cce404f89a72"
+    },
+    {
+      "region": "동해",
+      "name": "망상해변",
+      "desc": "넓은 백사장에서 수평선 위로 보는 일출",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 37.59772, "lng": 129.08202 },
+      "source": "https://dh.go.kr/tour/index.do?menuCode=07020202"
+    },
+    {
+      "region": "여수",
+      "name": "향일암",
+      "desc": "돌산의 암자에서 내려다보는 남해 일출",
+      "kind": "사찰",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 34.5916, "lng": 127.80381 },
+      "source": "https://yeosu.go.kr/tour/travel/10tour/hyangilam"
+    },
+    {
+      "region": "당진",
+      "name": "왜목마을",
+      "desc": "동쪽을 향한 서해 해변에서 만나는 일출",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 37.04467, "lng": 126.5291 },
+      "source": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01_03/view.do?cntno=81"
     }
   ]
 }
