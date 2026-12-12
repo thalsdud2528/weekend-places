@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1646ae">
+  <title>주말 어디갈까</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <h1>주말 어디갈까</h1>
+        <p>이번 주말, 어디 갈지 고민될 때</p>
+      </div>
+      <div class="hero-map" aria-hidden="true">
+        <span class="map-route"></span>
+        <span class="map-pin"></span>
+      </div>
+    </header>
+
+    <section class="explore" aria-label="여행지 둘러보기">
+      <div class="filter" id="filter" hidden>
+        <h2 id="region-label">지역 선택</h2>
+        <div id="region-buttons" class="region-buttons" role="group" aria-labelledby="region-label"></div>
+      </div>
+
+      <p id="message" class="message" role="status">여행지를 불러오는 중이에요.</p>
+
+      <section id="results" class="results" aria-labelledby="results-title" hidden>
+        <header class="results-heading" aria-live="polite" aria-atomic="true">
+          <h2 id="results-title"></h2>
+          <span id="place-count" class="place-count"></span>
+        </header>
+        <ul id="place-list" class="place-list"></ul>
+        <p id="empty-state" class="message" hidden>아직 등록된 여행지가 없어요.</p>
+      </section>
+    </section>
+  </main>
+
+  <template id="place-template">
+    <li class="place-card">
+      <span class="place-kind"></span>
+      <h3 class="place-name"></h3>
+      <p class="place-description"></p>
+      <a class="place-source" target="_blank" rel="noopener noreferrer">
+        출처 보기 <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+  </template>
+</body>
+</html>
