@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주"],
+  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시"],
   "places": [
     {
       "region": "서울",
@@ -72,6 +72,38 @@
       "kind": "박물관",
       "location": { "lat": 37.79822, "lng": 128.89787 },
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=fd828d8b-2413-407c-bb33-e3376115a9e7"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "불국사",
+      "desc": "토함산에 자리한 신라 시대 사찰",
+      "kind": "사찰",
+      "location": { "lat": 35.79, "lng": 129.33222 },
+      "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1333705020000&pageNo=1_1_1_1"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "첨성대",
+      "desc": "별을 관측하던 신라의 돌 천문대",
+      "kind": "천문대",
+      "location": { "lat": 35.834722, "lng": 129.219 },
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9d506d09-62ec-40d4-87a2-a0fd35b25b80"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "동궁과 월지",
+      "desc": "신라 별궁 터와 정자가 비치는 연못",
+      "kind": "유적",
+      "location": { "lat": 35.83476, "lng": 129.22642 },
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=b046dbdc-67db-49f0-acca-fffa75befdf9"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "국립경주박물관",
+      "desc": "신라의 유물과 문화를 만나는 박물관",
+      "kind": "박물관",
+      "location": { "lat": 35.82898, "lng": 129.22836 },
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=56a55559-7cb2-4e5e-97b0-02de82ab79b2"
     }
   ]
 }
