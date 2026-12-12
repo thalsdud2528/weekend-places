@@ -6,6 +6,8 @@
       "name": "경복궁",
       "desc": "조선 왕조의 첫 궁궐",
       "kind": "궁궐",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.57988, "lng": 126.9768 },
       "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072"
     },
@@ -14,6 +16,8 @@
       "name": "북한산",
       "desc": "바위 봉우리와 계곡이 어우러진 산",
       "kind": "산",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.65863, "lng": 126.978 },
       "source": "https://korean.visitseoul.net/area/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/KOP000369"
     },
@@ -22,6 +26,8 @@
       "name": "국립중앙박물관",
       "desc": "시대별 유물로 한국 역사를 만나는 곳",
       "kind": "박물관",
+      "indoor": true,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.52393, "lng": 126.98037 },
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7d098879-9fd1-4b7a-b350-1815a4271deb"
     },
@@ -30,6 +36,8 @@
       "name": "해운대해수욕장",
       "desc": "넓은 백사장으로 유명한 부산의 해변",
       "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.15855, "lng": 129.16053 },
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=65cb9bcc-a7f9-4dac-ab2a-7ead31f54a0c"
     },
@@ -38,6 +46,8 @@
       "name": "해동용궁사",
       "desc": "기장 바닷가 바위 위에 자리한 사찰",
       "kind": "사찰",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.18833, "lng": 129.22333 },
       "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301001001000&uc_seq=261"
     },
@@ -46,6 +56,8 @@
       "name": "감천문화마을",
       "desc": "산비탈을 따라 집과 골목이 이어진 마을",
       "kind": "마을",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.097, "lng": 129.009 },
       "source": "https://saha.go.kr/tour/contents.do?mId=0101010000"
     },
@@ -54,6 +66,8 @@
       "name": "경포해변",
       "desc": "동해와 소나무 숲이 만나는 해변",
       "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.80389, "lng": 128.90969 },
       "source": "https://access.visitkorea.or.kr/opentour/detail.do?cotId=aecbf04b-0211-4ef4-b8c4-6c4fe8d59700"
     },
@@ -62,6 +76,8 @@
       "name": "오죽헌",
       "desc": "율곡 이이가 태어난 조선 시대 고택",
       "kind": "고택",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.77856, "lng": 128.87778 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=679100b3-4c51-452c-8ca1-ee196477cce1"
     },
@@ -70,6 +86,8 @@
       "name": "참소리축음기·에디슨과학박물관",
       "desc": "옛 축음기와 에디슨 발명품을 만나는 곳",
       "kind": "박물관",
+      "indoor": true,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.79822, "lng": 128.89787 },
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=fd828d8b-2413-407c-bb33-e3376115a9e7"
     },
@@ -78,6 +96,8 @@
       "name": "성산일출봉",
       "desc": "바다 위로 솟은 화산 분화구",
       "kind": "오름",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 33.4584, "lng": 126.9429 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f5da2334-1c8c-4049-8e06-4db38333a57f"
     },
@@ -86,6 +106,8 @@
       "name": "협재해수욕장",
       "desc": "비양도가 보이는 에메랄드빛 해변",
       "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 33.39511, "lng": 126.24028 },
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=110946"
     },
@@ -94,6 +116,8 @@
       "name": "국립제주박물관",
       "desc": "제주의 역사와 문화유산을 만나는 곳",
       "kind": "박물관",
+      "indoor": true,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 33.51346, "lng": 126.54891 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ff789bdc-e732-439d-a3fd-aec0029624a5"
     },
@@ -102,6 +126,8 @@
       "name": "불국사",
       "desc": "토함산에 자리한 신라 시대 사찰",
       "kind": "사찰",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.79, "lng": 129.33222 },
       "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1333705020000&pageNo=1_1_1_1"
     },
@@ -110,6 +136,8 @@
       "name": "첨성대",
       "desc": "별을 관측하던 신라의 돌 천문대",
       "kind": "천문대",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.834722, "lng": 129.219 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9d506d09-62ec-40d4-87a2-a0fd35b25b80"
     },
@@ -118,6 +146,8 @@
       "name": "동궁과 월지",
       "desc": "신라 별궁 터와 정자가 비치는 연못",
       "kind": "유적",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.83476, "lng": 129.22642 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=b046dbdc-67db-49f0-acca-fffa75befdf9"
     },
@@ -126,6 +156,8 @@
       "name": "국립경주박물관",
       "desc": "신라의 유물과 문화를 만나는 박물관",
       "kind": "박물관",
+      "indoor": true,
+      "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.82898, "lng": 129.22836 },
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=56a55559-7cb2-4e5e-97b0-02de82ab79b2"
     }

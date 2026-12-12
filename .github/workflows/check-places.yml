@@ -1,0 +1,19 @@
+name: 여행지 데이터 검사
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  validate-places:
+    name: 여행지 데이터 검증
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 데이터와 이미지 확인
+        run: python3 scripts/check_places.py
