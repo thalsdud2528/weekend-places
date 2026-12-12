@@ -1,165 +1,185 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시"],
+  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시", "울산", "포항", "동해", "여수", "당진"],
   "places": [
     {
       "region": "서울",
-      "name": "경복궁",
-      "desc": "조선 왕조의 첫 궁궐",
-      "kind": "궁궐",
+      "name": "삼성해맞이공원",
+      "desc": "한강 건너 잠실 쪽 하늘이 밝아오는 곳",
+      "kind": "공원",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 37.57988, "lng": 126.9768 },
-      "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072"
+      "location": { "lat": 37.519651, "lng": 127.063062 },
+      "source": "https://www.seoul.go.kr/story/sunrise/"
     },
     {
       "region": "서울",
-      "name": "북한산",
-      "desc": "바위 봉우리와 계곡이 어우러진 산",
-      "kind": "산",
+      "name": "하늘공원",
+      "desc": "동쪽 전망대에서 도심 너머로 맞는 첫 해",
+      "kind": "공원",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 37.65863, "lng": 126.978 },
-      "source": "https://korean.visitseoul.net/area/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/KOP000369"
-    },
-    {
-      "region": "서울",
-      "name": "국립중앙박물관",
-      "desc": "시대별 유물로 한국 역사를 만나는 곳",
-      "kind": "박물관",
-      "indoor": true,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 37.52393, "lng": 126.98037 },
-      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=7d098879-9fd1-4b7a-b350-1815a4271deb"
+      "location": { "lat": 37.568, "lng": 126.886 },
+      "source": "https://www.seoul.go.kr/story/sunrise/"
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
-      "desc": "넓은 백사장으로 유명한 부산의 해변",
+      "desc": "동백섬과 달맞이고개 사이 바다의 일출",
       "kind": "해변",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
       "location": { "lat": 35.15855, "lng": 129.16053 },
-      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=65cb9bcc-a7f9-4dac-ab2a-7ead31f54a0c"
+      "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=487"
     },
     {
       "region": "부산",
-      "name": "해동용궁사",
-      "desc": "기장 바닷가 바위 위에 자리한 사찰",
-      "kind": "사찰",
+      "name": "송정해수욕장",
+      "desc": "죽도공원 송일정과 함께 보는 바다 일출",
+      "kind": "해변",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.18833, "lng": 129.22333 },
-      "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000301001001000&uc_seq=261"
+      "location": { "lat": 35.18046, "lng": 129.20335 },
+      "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=487"
     },
     {
-      "region": "부산",
-      "name": "감천문화마을",
-      "desc": "산비탈을 따라 집과 골목이 이어진 마을",
-      "kind": "마을",
+      "region": "강릉",
+      "name": "정동진 모래시계공원",
+      "desc": "모래시계 옆에서 동해의 첫 해를 보는 곳",
+      "kind": "공원",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.097, "lng": 129.009 },
-      "source": "https://saha.go.kr/tour/contents.do?mId=0101010000"
+      "location": { "lat": 37.68707, "lng": 129.03794 },
+      "source": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=6&pSeq=13573"
     },
     {
       "region": "강릉",
       "name": "경포해변",
-      "desc": "동해와 소나무 숲이 만나는 해변",
+      "desc": "넓은 백사장에서 수평선 너머 해돋이",
       "kind": "해변",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
       "location": { "lat": 37.80389, "lng": 128.90969 },
-      "source": "https://access.visitkorea.or.kr/opentour/detail.do?cotId=aecbf04b-0211-4ef4-b8c4-6c4fe8d59700"
-    },
-    {
-      "region": "강릉",
-      "name": "오죽헌",
-      "desc": "율곡 이이가 태어난 조선 시대 고택",
-      "kind": "고택",
-      "indoor": false,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 37.77856, "lng": 128.87778 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=679100b3-4c51-452c-8ca1-ee196477cce1"
-    },
-    {
-      "region": "강릉",
-      "name": "참소리축음기·에디슨과학박물관",
-      "desc": "옛 축음기와 에디슨 발명품을 만나는 곳",
-      "kind": "박물관",
-      "indoor": true,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 37.79822, "lng": 128.89787 },
-      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=fd828d8b-2413-407c-bb33-e3376115a9e7"
+      "source": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=6&pSeq=13573"
     },
     {
       "region": "제주",
-      "name": "성산일출봉",
-      "desc": "바다 위로 솟은 화산 분화구",
-      "kind": "오름",
-      "indoor": false,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 33.4584, "lng": 126.9429 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f5da2334-1c8c-4049-8e06-4db38333a57f"
-    },
-    {
-      "region": "제주",
-      "name": "협재해수욕장",
-      "desc": "비양도가 보이는 에메랄드빛 해변",
+      "name": "광치기해변",
+      "desc": "성산일출봉을 곁에 두고 보는 바다 일출",
       "kind": "해변",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 33.39511, "lng": 126.24028 },
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=110946"
+      "location": { "lat": 33.45245, "lng": 126.92458 },
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e871673d-1764-4c22-b781-8cdabdc4fb4a"
     },
     {
       "region": "제주",
-      "name": "국립제주박물관",
-      "desc": "제주의 역사와 문화유산을 만나는 곳",
-      "kind": "박물관",
-      "indoor": true,
+      "name": "지미봉",
+      "desc": "성산일출봉과 우도를 내려다보는 일출",
+      "kind": "오름",
+      "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 33.51346, "lng": 126.54891 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ff789bdc-e732-439d-a3fd-aec0029624a5"
+      "location": { "lat": 33.49931, "lng": 126.90244 },
+      "source": "https://www.visitjeju.net/kr/themtour/view?contentsid=CNTS_300000000015296"
     },
     {
       "region": "경상북도 경주시",
-      "name": "불국사",
-      "desc": "토함산에 자리한 신라 시대 사찰",
+      "name": "봉길대왕암해변",
+      "desc": "문무대왕릉 앞바다에서 맞는 새해 첫 해",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.74028, "lng": 129.48382 },
+      "source": "https://www.gyeongju.go.kr/tour_bak/page.do?mnu_uid=2882"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "송대말등대",
+      "desc": "소나무와 갯바위가 어우러진 일출 명소",
+      "kind": "등대",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.80689, "lng": 129.51128 },
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4862"
+    },
+    {
+      "region": "울산",
+      "name": "간절곶",
+      "desc": "등대 앞 탁 트인 바다에서 맞는 첫 해",
+      "kind": "곶",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.35921, "lng": 129.36179 },
+      "source": "https://www.ulsan.go.kr/tour/kor/contents.ulsan?mId=001001004002000000"
+    },
+    {
+      "region": "울산",
+      "name": "대왕암공원",
+      "desc": "해안 바위 너머로 떠오르는 동해의 해",
+      "kind": "공원",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.49238, "lng": 129.43969 },
+      "source": "https://webzine.ulsan.go.kr/contents/view.do?bbsId=BBSMSTR_000000000180&nttId=15494"
+    },
+    {
+      "region": "포항",
+      "name": "호미곶 해맞이광장",
+      "desc": "상생의 손 너머 수평선에서 맞는 첫 해",
+      "kind": "광장",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 36.07679, "lng": 129.56803 },
+      "source": "https://pohang.go.kr/phtour/wmap/tourInformation/view.do?tour_info_idx=191"
+    },
+    {
+      "region": "포항",
+      "name": "구룡포해수욕장",
+      "desc": "바다를 향한 백사장에서 맞는 동해 일출",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 35.99721, "lng": 129.56669 },
+      "source": "https://www1.pohang.go.kr/dept/contents.do?mid=0305010100"
+    },
+    {
+      "region": "동해",
+      "name": "추암해변",
+      "desc": "촛대바위 곁으로 떠오르는 해를 보는 곳",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 37.4791, "lng": 129.1594 },
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a6bc2c12-ecf6-4cda-ab2d-cce404f89a72"
+    },
+    {
+      "region": "동해",
+      "name": "망상해변",
+      "desc": "넓은 백사장에서 수평선 위로 보는 일출",
+      "kind": "해변",
+      "indoor": false,
+      "image": "./images/place-placeholder.svg",
+      "location": { "lat": 37.59772, "lng": 129.08202 },
+      "source": "https://dh.go.kr/tour/index.do?menuCode=07020202"
+    },
+    {
+      "region": "여수",
+      "name": "향일암",
+      "desc": "돌산의 암자에서 내려다보는 남해 일출",
       "kind": "사찰",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.79, "lng": 129.33222 },
-      "source": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1333705020000&pageNo=1_1_1_1"
+      "location": { "lat": 34.5916, "lng": 127.80381 },
+      "source": "https://yeosu.go.kr/tour/travel/10tour/hyangilam"
     },
     {
-      "region": "경상북도 경주시",
-      "name": "첨성대",
-      "desc": "별을 관측하던 신라의 돌 천문대",
-      "kind": "천문대",
+      "region": "당진",
+      "name": "왜목마을",
+      "desc": "동쪽을 향한 서해 해변에서 만나는 일출",
+      "kind": "해변",
       "indoor": false,
       "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.834722, "lng": 129.219 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9d506d09-62ec-40d4-87a2-a0fd35b25b80"
-    },
-    {
-      "region": "경상북도 경주시",
-      "name": "동궁과 월지",
-      "desc": "신라 별궁 터와 정자가 비치는 연못",
-      "kind": "유적",
-      "indoor": false,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.83476, "lng": 129.22642 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=b046dbdc-67db-49f0-acca-fffa75befdf9"
-    },
-    {
-      "region": "경상북도 경주시",
-      "name": "국립경주박물관",
-      "desc": "신라의 유물과 문화를 만나는 박물관",
-      "kind": "박물관",
-      "indoor": true,
-      "image": "./images/place-placeholder.svg",
-      "location": { "lat": 35.82898, "lng": 129.22836 },
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=56a55559-7cb2-4e5e-97b0-02de82ab79b2"
+      "location": { "lat": 37.04467, "lng": 126.5291 },
+      "source": "https://www.dangjin.go.kr/prog/tursmCn/tour/sub02_01_03/view.do?cntno=81"
     }
   ]
 }
